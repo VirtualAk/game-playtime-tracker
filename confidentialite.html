@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Règles de confidentialité · Game Playtime Tracker</title>
+<style>
+  :root { color-scheme: light dark; --fg: #1b1b1b; --muted: #5c5c5c; --bg: #f7f7f7; --line: #e3e3e3; --accent: #0f6b75; }
+  @media (prefers-color-scheme: dark) {
+    :root { --fg: #f0f0f0; --muted: #b4b4b4; --bg: #202020; --line: #3a3a3a; --accent: #5cc4cf; }
+  }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--bg); color: var(--fg); font: 16px/1.6 "Segoe UI Variable Text", "Segoe UI", system-ui, sans-serif; }
+  main { max-width: 680px; margin: 0 auto; padding: 56px 24px 72px; }
+  h1 { font: 600 32px/1.2 "Segoe UI Variable Display", "Segoe UI", system-ui, sans-serif; margin: 0 0 8px; }
+  .lead { color: var(--muted); margin: 0 0 32px; }
+  h2 { font-size: 18px; font-weight: 600; margin: 32px 0 8px; }
+  ul { padding-left: 20px; margin: 0; }
+  li { margin: 4px 0; }
+  a { color: var(--accent); }
+  code { font-family: "Cascadia Mono", Consolas, monospace; font-size: 14px; }
+  footer { margin-top: 48px; padding-top: 16px; border-top: 1px solid var(--line); color: var(--muted); font-size: 14px; }
+</style>
+</head>
+<body>
+<main>
+  <h1>Règles de confidentialité</h1>
+  <p class="lead">Game Playtime Tracker · mises à jour le 8 décembre 2026</p>
+
+  <p>Game Playtime Tracker est une application Windows qui mesure le temps passé dans vos jeux. Elle ne collecte aucune donnée pour le compte de son développeur : il n'y a ni serveur, ni publicité, ni mesure d'audience.</p>
+
+  <h2>Données enregistrées sur votre PC</h2>
+  <p>L'application enregistre dans <code>%APPDATA%\GamePlaytimeTracker</code> :</p>
+  <ul>
+    <li>la liste de vos jeux, leurs temps de jeu et leurs jaquettes ;</li>
+    <li>l'historique de vos sessions de jeu ;</li>
+    <li>vos réglages et les connexions aux plateformes de jeux que vous avez choisi d'ajouter.</li>
+  </ul>
+  <p>Les clés et jetons de connexion sont chiffrés avec la protection des données de Windows : ils ne peuvent être lus que depuis votre session Windows.</p>
+
+  <h2>Plateformes de jeux</h2>
+  <p>Quand vous connectez un compte Steam, Xbox, Epic, EA, Ubisoft, GOG ou Battle.net, l'application interroge directement cette plateforme pour lire votre liste de jeux et vos temps de jeu. Ces informations ne sont envoyées nulle part ailleurs.</p>
+
+  <h2>Sauvegarde sur Google Drive</h2>
+  <p>La sauvegarde est facultative et ne fonctionne qu'après votre connexion à Google.</p>
+  <ul>
+    <li><strong>Accès demandé :</strong> uniquement l'autorisation <code>drive.appdata</code>. L'application ne voit que son propre dossier privé sur votre Google Drive ; elle n'a accès à aucun de vos fichiers ou documents.</li>
+    <li><strong>Contenu envoyé :</strong> la liste de vos jeux et leurs temps de jeu, l'historique des sessions et les jaquettes que vous avez choisies. Aucun mot de passe, clé ou jeton n'est inclus.</li>
+    <li><strong>Destination :</strong> votre propre Google Drive, et rien d'autre. Ces données ne sont ni partagées, ni vendues, ni utilisées à d'autres fins que la sauvegarde et la restauration de votre bibliothèque.</li>
+    <li><strong>Conservation :</strong> les 30 sauvegardes les plus récentes de chaque PC ; les plus anciennes sont supprimées automatiquement.</li>
+  </ul>
+  <p>L'utilisation des informations reçues des API Google respecte les <a href="https://developers.google.com/terms/api-services-user-data-policy">règles relatives aux données utilisateur des services API Google</a>, y compris les exigences d'utilisation limitée.</p>
+
+  <h2>Supprimer vos données</h2>
+  <ul>
+    <li><strong>Sur votre PC :</strong> désinstallez l'application puis supprimez le dossier <code>%APPDATA%\GamePlaytimeTracker</code>.</li>
+    <li><strong>Accès à Google Drive :</strong> cliquez sur « Déconnecter » dans Paramètres &gt; Sauvegarde, ou retirez l'accès depuis <a href="https://myaccount.google.com/permissions">myaccount.google.com/permissions</a>.</li>
+    <li><strong>Sauvegardes sur Google Drive :</strong> sur drive.google.com, ouvrez Paramètres &gt; Gérer les applications, puis choisissez « Supprimer les données d'application masquées » pour Game Playtime Tracker.</li>
+  </ul>
+
+  <h2>Contact</h2>
+  <p>Pour toute question : <a href="mailto:bensedira.mehdi@gmail.com">bensedira.mehdi@gmail.com</a>.</p>
+
+  <footer><a href="index.html">Game Playtime Tracker</a></footer>
+</main>
+</body>
+</html>
