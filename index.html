@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Game Playtime Tracker</title>
+<style>
+  :root { color-scheme: light dark; --fg: #1b1b1b; --muted: #5c5c5c; --bg: #f7f7f7; --card: #ffffff; --line: #e3e3e3; --accent: #0f6b75; }
+  @media (prefers-color-scheme: dark) {
+    :root { --fg: #f0f0f0; --muted: #b4b4b4; --bg: #202020; --card: #2b2b2b; --line: #3a3a3a; --accent: #5cc4cf; }
+  }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--bg); color: var(--fg); font: 16px/1.6 "Segoe UI Variable Text", "Segoe UI", system-ui, sans-serif; }
+  main { max-width: 680px; margin: 0 auto; padding: 56px 24px 72px; }
+  h1 { font: 600 32px/1.2 "Segoe UI Variable Display", "Segoe UI", system-ui, sans-serif; margin: 0 0 8px; }
+  .lead { color: var(--muted); font-size: 18px; margin: 0 0 32px; }
+  h2 { font-size: 18px; font-weight: 600; margin: 32px 0 8px; }
+  ul { padding-left: 20px; margin: 0; }
+  li { margin: 4px 0; }
+  a { color: var(--accent); }
+  footer { margin-top: 48px; padding-top: 16px; border-top: 1px solid var(--line); color: var(--muted); font-size: 14px; }
+</style>
+</head>
+<body>
+<main>
+  <h1>Game Playtime Tracker</h1>
+  <p class="lead">Une application Windows qui mesure le temps passé dans vos jeux PC, toutes boutiques confondues.</p>
+
+  <h2>Ce qu'elle fait</h2>
+  <ul>
+    <li>Réunit vos jeux Steam, Xbox, Epic, EA, Ubisoft, GOG, Battle.net et vos jeux ajoutés à la main dans une seule bibliothèque.</li>
+    <li>Mesure vos sessions de jeu sur ce PC et affiche votre temps total, plateforme par plateforme.</li>
+    <li>Garde l'historique de vos sessions et des statistiques par semaine, mois et année.</li>
+    <li>Sauvegarde, si vous le choisissez, votre bibliothèque sur votre propre Google Drive, une fois par jour.</li>
+  </ul>
+
+  <h2>Vos données</h2>
+  <p>Vos données restent sur votre PC et, si vous activez la sauvegarde, dans un dossier privé de l'application sur votre Google Drive. Rien n'est envoyé au développeur. Le détail est dans les <a href="confidentialite.html">règles de confidentialité</a>.</p>
+
+  <footer>Application personnelle, sans publicité ni mesure d'audience. · <a href="confidentialite.html">Règles de confidentialité</a></footer>
+</main>
+</body>
+</html>
