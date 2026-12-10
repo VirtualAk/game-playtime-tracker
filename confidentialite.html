@@ -25,7 +25,7 @@
 <body>
 <main>
   <h1>Règles de confidentialité</h1>
-  <p class="lead">Game Playtime Tracker · mises à jour le 8 décembre 2026</p>
+  <p class="lead">Game Playtime Tracker · mises à jour le 10 décembre 2026</p>
 
   <p>Game Playtime Tracker est une application Windows qui mesure le temps passé dans vos jeux. Elle ne collecte aucune donnée pour le compte de son développeur : il n'y a ni serveur, ni publicité, ni mesure d'audience.</p>
 
@@ -34,28 +34,35 @@
   <ul>
     <li>la liste de vos jeux, leurs temps de jeu et leurs jaquettes ;</li>
     <li>l'historique de vos sessions de jeu ;</li>
-    <li>vos réglages et les connexions aux plateformes de jeux que vous avez choisi d'ajouter.</li>
+    <li>vos réglages et les connexions aux plateformes de jeux que vous avez choisi d'ajouter ;</li>
+    <li>les dossiers où vos jeux enregistrent leurs parties, que l'application repère elle-même.</li>
   </ul>
+  <p>Les copies de vos parties de jeux sont enregistrées dans le dossier que vous choisissez, <code>%USERPROFILE%\Sauvegardes de jeux</code> par défaut. Elles ne quittent votre PC que si vous activez leur envoi sur Google Drive.</p>
   <p>Les clés et jetons de connexion sont chiffrés avec la protection des données de Windows : ils ne peuvent être lus que depuis votre session Windows.</p>
 
   <h2>Plateformes de jeux</h2>
   <p>Quand vous connectez un compte Steam, Xbox, Epic, EA, Ubisoft, GOG ou Battle.net, l'application interroge directement cette plateforme pour lire votre liste de jeux et vos temps de jeu. Ces informations ne sont envoyées nulle part ailleurs.</p>
+
+  <h2>Liste publique des emplacements de sauvegarde</h2>
+  <p>Pour trouver où chaque jeu enregistre ses parties, l'application télécharge au plus une fois par jour la liste publique du projet Ludusavi, depuis GitHub (<code>raw.githubusercontent.com</code>). Il s'agit d'un simple téléchargement : aucune information sur vous ni sur vos jeux n'est envoyée.</p>
 
   <h2>Sauvegarde sur Google Drive</h2>
   <p>La sauvegarde est facultative et ne fonctionne qu'après votre connexion à Google.</p>
   <ul>
     <li><strong>Accès demandé :</strong> uniquement l'autorisation <code>drive.appdata</code>. L'application ne voit que son propre dossier privé sur votre Google Drive ; elle n'a accès à aucun de vos fichiers ou documents.</li>
     <li><strong>Contenu envoyé :</strong> la liste de vos jeux et leurs temps de jeu, l'historique des sessions et les jaquettes que vous avez choisies. Aucun mot de passe, clé ou jeton n'est inclus.</li>
-    <li><strong>Destination :</strong> votre propre Google Drive, et rien d'autre. Ces données ne sont ni partagées, ni vendues, ni utilisées à d'autres fins que la sauvegarde et la restauration de votre bibliothèque.</li>
-    <li><strong>Conservation :</strong> les 30 sauvegardes les plus récentes de chaque PC ; les plus anciennes sont supprimées automatiquement.</li>
+    <li><strong>Parties de jeux, seulement si vous activez « Envoyer aussi sur Google Drive » :</strong> une copie compressée des fichiers de sauvegarde de vos jeux, avec le nom du jeu, les dossiers d'origine, la date et le nom de votre PC. Ce réglage est désactivé par défaut. Les fichiers d'une partie peuvent contenir ce que le jeu y enregistre, par exemple votre pseudo.</li>
+    <li><strong>Destination :</strong> votre propre Google Drive, et rien d'autre. Ces données ne sont ni partagées, ni vendues, ni utilisées à d'autres fins que la sauvegarde et la restauration de votre bibliothèque et de vos parties.</li>
+    <li><strong>Conservation :</strong> les 30 sauvegardes de la bibliothèque les plus récentes de chaque PC ; pour les parties, le nombre de versions par jeu que vous choisissez (une par défaut). Les plus anciennes sont supprimées automatiquement.</li>
   </ul>
   <p>L'utilisation des informations reçues des API Google respecte les <a href="https://developers.google.com/terms/api-services-user-data-policy">règles relatives aux données utilisateur des services API Google</a>, y compris les exigences d'utilisation limitée.</p>
 
   <h2>Supprimer vos données</h2>
   <ul>
-    <li><strong>Sur votre PC :</strong> désinstallez l'application puis supprimez le dossier <code>%APPDATA%\GamePlaytimeTracker</code>.</li>
+    <li><strong>Sur votre PC :</strong> désinstallez l'application puis supprimez le dossier <code>%APPDATA%\GamePlaytimeTracker</code>, ainsi que le dossier des copies de vos parties (<code>%USERPROFILE%\Sauvegardes de jeux</code> par défaut) si vous ne voulez pas les garder.</li>
     <li><strong>Accès à Google Drive :</strong> cliquez sur « Déconnecter » dans Paramètres &gt; Sauvegarde, ou retirez l'accès depuis <a href="https://myaccount.google.com/permissions">myaccount.google.com/permissions</a>.</li>
-    <li><strong>Sauvegardes sur Google Drive :</strong> sur drive.google.com, ouvrez Paramètres &gt; Gérer les applications, puis choisissez « Supprimer les données d'application masquées » pour Game Playtime Tracker.</li>
+    <li><strong>Parties de jeux sur Google Drive :</strong> désactivez « Envoyer aussi sur Google Drive » dans Paramètres &gt; Sauvegarde, puis choisissez « Supprimer… ».</li>
+    <li><strong>Toutes les sauvegardes sur Google Drive :</strong> sur drive.google.com, ouvrez Paramètres &gt; Gérer les applications, puis choisissez « Supprimer les données d'application masquées » pour Game Playtime Tracker.</li>
   </ul>
 
   <h2>Contact</h2>
